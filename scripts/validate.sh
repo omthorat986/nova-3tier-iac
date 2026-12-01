@@ -3,6 +3,7 @@
 # unexecuted change set (AWS's "plan"). Usage: ALERT_EMAIL=you@example.com ./scripts/validate.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
+export AWS_PAGER=""
 
 STACK_NAME="${STACK_NAME:-nova-dev}"
 ALERT_EMAIL="${ALERT_EMAIL:-you@example.com}"
